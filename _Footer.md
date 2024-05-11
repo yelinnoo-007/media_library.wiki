@@ -1,1 +1,1 @@
-# copy; ITVision Hub. All right reserved.
+# `copy;` ITVision Hub. All right reserved.
